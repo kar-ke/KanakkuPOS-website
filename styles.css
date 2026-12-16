@@ -338,7 +338,7 @@ figure img, .tile-art img { display: block; width: 100%; height: auto; }
 .promise {
   --nav-px: 16px;
   position: relative;
-  margin: 72px 0 40px;
+  margin: 100px 0 40px;
   overflow: visible;
 }
 .promise-bg {
