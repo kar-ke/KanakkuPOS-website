@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-t="guide.title">How Kanakku works — a step-by-step walkthrough</title>
+  <meta name="description" content="Every screen of Kanakku, step by step: setting up, billing, payments, khata, stock in, reorder on WhatsApp, estimates on your letterhead, reports, staff and backups. In English and Tamil.">
+  <meta name="theme-color" content="#146c46">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="How Kanakku works — every screen, step by step">
+  <meta property="og:type" content="article">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html" aria-label="Kanakku home">
+      <img src="favicon.svg" alt="" width="32" height="32">
+      <span>Kanakku</span>
+    </a>
+    <nav class="nav-links" aria-label="Pages">
+      <a href="index.html#features" data-t="nav.features">Features</a>
+      <a href="index.html#documents" data-t="nav.documents">Documents</a>
+      <a href="index.html#pricing" data-t="nav.pricing">Pricing</a>
+      <a href="index.html#faq" data-t="nav.faq">FAQ</a>
+      <a href="guide.html" class="active" aria-current="page" data-t="nav.guide">Walkthrough</a>
+    </nav>
+    <button class="lang-btn" type="button" data-lang-toggle lang="ta">தமிழ்</button>
+    <a class="btn btn-primary btn-sm" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="nav.download">Download</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+      <svg class="i-open" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="i-close" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menu" hidden>
+    <div class="wrap">
+      <a href="index.html" data-t="footer.home">Home</a>
+      <a href="guide.html" class="active" aria-current="page" data-t="nav.guide">Walkthrough</a>
+      <a href="index.html#features" data-t="nav.features">Features</a>
+      <a href="index.html#documents" data-t="nav.documents">Documents</a>
+      <a href="index.html#pricing" data-t="nav.pricing">Pricing</a>
+      <a href="index.html#faq" data-t="nav.faq">FAQ</a>
+      <a class="btn btn-primary btn-lg block" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="btn.download">Download for Windows</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="g-hero">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow" data-t="g.eyebrow">Walkthrough</p>
+      <h1 data-t="g.h1">Every screen, step by step.</h1>
+      <p class="lede" data-t="g.lede">From the first day to the back office: 16 screens, a picture each.</p>
+      <div class="g-shops">
+        <span data-t="g.shops">Pictures from two demo shops:</span>
+        <span data-t="g.shop1"><b>Sri Lakshmi Stores</b> · grocery</span>
+        <span data-t="g.shop2"><b>RJS Traders</b> · construction materials</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap g-layout">
+    <nav class="toc" aria-label="Contents">
+      <ol>
+        <li><p class="chapter-name" data-t="ch.start">Getting started</p><a href="#setup"><span>01</span><em data-t="g.setup.h">Set up your shop</em></a></li>
+        <li><a href="#signin"><span>02</span><em data-t="g.signin.h">Sign in with your PIN</em></a></li>
+        <li><a href="#products"><span>03</span><em data-t="g.products.h">Add your products</em></a></li>
+        <li><p class="chapter-name" data-t="ch.counter">At the counter</p><a href="#billing"><span>04</span><em data-t="g.billing.h">Make a bill</em></a></li>
+        <li><a href="#payment"><span>05</span><em data-t="g.pay.h">Take payment</em></a></li>
+        <li><a href="#after-sale"><span>06</span><em data-t="g.saved.h">After the sale</em></a></li>
+        <li><a href="#bills"><span>07</span><em data-t="g.bills.h">Find a bill, reprint, take a return</em></a></li>
+        <li><p class="chapter-name" data-t="ch.stock">Customers &amp; stock</p><a href="#khata"><span>08</span><em data-t="g.khata.h">Customers and khata</em></a></li>
+        <li><a href="#stockin"><span>09</span><em data-t="g.stockin.h">Stock in from a dealer</em></a></li>
+        <li><a href="#reorder"><span>10</span><em data-t="g.reorder.h">Reorder on WhatsApp</em></a></li>
+        <li><p class="chapter-name" data-t="ch.docs">Documents</p><a href="#letterhead"><span>11</span><em data-t="g.lh.h">Your letterhead</em></a></li>
+        <li><a href="#estimates"><span>12</span><em data-t="g.est.h">Estimates and quotations</em></a></li>
+        <li><a href="#a4"><span>13</span><em data-t="g.a4.h">A4 bills and letters</em></a></li>
+        <li><p class="chapter-name" data-t="ch.office">Back office</p><a href="#reports"><span>14</span><em data-t="g.reports.h">Reports, GST and day close</em></a></li>
+        <li><a href="#staff"><span>15</span><em data-t="g.staff.h">Staff and PINs</em></a></li>
+        <li><a href="#backups"><span>16</span><em data-t="g.backup.h">Backups and updates</em></a></li>
+      </ol>
+    </nav>
+
+    <div class="g-content">
+
+      <div class="chapter">
+        <p class="eyebrow" data-t="ch.start">Getting started</p>
+
+        <section class="g-sec" id="setup">
+          <div class="g-title"><span class="num">1</span><h2 data-t="g.setup.h">Set up your shop</h2></div>
+          <p class="g-intro" data-t="g.setup.p">One screen, the first time you open it.</p>
+          <ol class="g-steps">
+            <li data-t="g.setup.s1">Pick your kind of shop</li>
+            <li data-t="g.setup.s2">Type name, address, phone numbers</li>
+            <li data-t="g.setup.s3">Choose your PIN</li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="shot"><img src="img/setup.webp" width="2880" height="1800" loading="lazy" alt="Set up your shop: kind of shop, name, address, phone numbers and GSTIN"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="signin">
+          <div class="g-title"><span class="num">2</span><h2 data-t="g.signin.h">Sign in with your PIN</h2></div>
+          <p class="g-intro" data-t="g.signin.p">Everyone has their own PIN.</p>
+          <ol class="g-steps">
+            <li data-t="g.signin.s1">Type your PIN, press Enter</li>
+            <li data-t="g.signin.s2">Press <b>Lock</b> when you step away</li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="shot mid"><img src="img/login.webp" width="2880" height="1800" loading="lazy" alt="PIN pad to sign in"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="products">
+          <div class="g-title"><span class="num">3</span><h2 data-t="g.products.h">Add your products</h2></div>
+          <p class="g-intro" data-t="g.products.p">Price, MRP, GST and stock in one place.</p>
+          <ol class="g-steps">
+            <li data-t="g.products.s1"><b>Add product</b>, or import from Excel</li>
+            <li data-t="g.products.s2">Loose items by the kg, with a short code</li>
+            <li data-t="g.products.s3">Added by mistake? <b>Delete</b></li>
+          </ol>
+          <div class="g-figs pair">
+            <figure class="shot"><img src="img/products.webp" width="2880" height="1800" loading="lazy" alt="Products list with price, MRP, GST and stock"></figure>
+            <figure class="crop"><img src="img/product-form.webp" width="1344" height="1510" loading="lazy" alt="Product window with a Delete button"></figure>
+          </div>
+        </section>
+
+      </div>
+
+      <div class="chapter">
+        <p class="eyebrow" data-t="ch.counter">At the counter</p>
+
+        <section class="g-sec" id="billing">
+          <div class="g-title"><span class="num">4</span><h2 data-t="g.billing.h">Make a bill</h2></div>
+          <p class="g-intro" data-t="g.billing.p">Products on the left, the bill on the right.</p>
+          <ol class="g-steps">
+            <li data-t="g.billing.s1">Scan, tap a tile, or type</li>
+            <li data-t="g.billing.s2">Loose items: weight or ₹ amount</li>
+            <li data-t="g.billing.s3"><b>Hold</b> <span class="kbd">F4</span> · <b>Recall</b> <span class="kbd">F5</span></li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="shot"><img src="img/billing.webp" width="2880" height="1800" loading="lazy" alt="Billing screen with a bill of eight items totalling ₹1,156"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="payment">
+          <div class="g-title"><span class="num">5</span><h2 data-t="g.pay.h">Take payment</h2></div>
+          <p class="g-intro" data-t="g.pay.p">Cash, UPI, card, khata, or split.</p>
+          <ol class="g-steps">
+            <li data-t="g.pay.s1">Press <b>Pay</b> <span class="kbd">F2</span></li>
+            <li data-t="g.pay.s2">The UPI QR has the exact amount</li>
+            <li data-t="g.pay.s3">The receipt prints by itself</li>
+          </ol>
+          <div class="g-figs pair-even">
+            <figure class="crop"><img src="img/pay-upi.webp" width="1152" height="1178" loading="lazy" alt="Payment window with a UPI QR for ₹1,156"></figure>
+            <figure class="paper narrow"><img src="img/receipt.webp" width="604" height="1368" loading="lazy" alt="The printed receipt for the same bill"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="after-sale">
+          <div class="g-title"><span class="num">6</span><h2 data-t="g.saved.h">After the sale</h2></div>
+          <p class="g-intro" data-t="g.saved.p">Every sale says it’s saved — even with no printer.</p>
+          <ol class="g-steps">
+            <li data-t="g.saved.s1">Print again any time from <b>Bills</b></li>
+            <li data-t="g.saved.s2">Scan the next item to start again</li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="shot"><img src="img/billing-saved.webp" width="2880" height="1800" loading="lazy" alt="Bill saved, with a note that no printer is connected"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="bills">
+          <div class="g-title"><span class="num">7</span><h2 data-t="g.bills.h">Find a bill, reprint, take a return</h2></div>
+          <p class="g-intro" data-t="g.bills.p">Every bill you’ve made, searchable.</p>
+          <ol class="g-steps">
+            <li data-t="g.bills.s1">Search by number, name or phone</li>
+            <li data-t="g.bills.s2">Reprint, or print as A4</li>
+            <li data-t="g.bills.s3"><b>Return items</b>: stock goes back</li>
+          </ol>
+          <div class="g-figs pair">
+            <figure class="shot"><img src="img/bills.webp" width="2880" height="1800" loading="lazy" alt="The bills list"></figure>
+            <figure class="crop"><img src="img/bill-drawer.webp" width="1152" height="1800" loading="lazy" alt="One bill opened, with Return items, A4 bill and Print receipt"></figure>
+          </div>
+        </section>
+
+      </div>
+
+      <div class="chapter">
+        <p class="eyebrow" data-t="ch.stock">Customers &amp; stock</p>
+
+        <section class="g-sec" id="khata">
+          <div class="g-title"><span class="num">8</span><h2 data-t="g.khata.h">Customers and khata</h2></div>
+          <p class="g-intro" data-t="g.khata.p">Credit bills go to the customer’s khata.</p>
+          <ol class="g-steps">
+            <li data-t="g.khata.s1">See who owes what</li>
+            <li data-t="g.khata.s2"><b>Receive payment</b> in cash or UPI</li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="shot"><img src="img/customers.webp" width="2880" height="1800" loading="lazy" alt="Customers with Meena’s khata open"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="stockin">
+          <div class="g-title"><span class="num">9</span><h2 data-t="g.stockin.h">Stock in from a dealer</h2></div>
+          <p class="g-intro" data-t="g.stockin.p">A whole delivery in one go.</p>
+          <ol class="g-steps">
+            <li data-t="g.stockin.s1">Pick the dealer</li>
+            <li data-t="g.stockin.s2">Scan items, with qty and rate</li>
+            <li data-t="g.stockin.s3"><b>Save</b> — stock goes up</li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="shot"><img src="img/stockin.webp" width="2880" height="1800" loading="lazy" alt="Stock in from Murugan Traders"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="reorder">
+          <div class="g-title"><span class="num">10</span><h2 data-t="g.reorder.h">Reorder on WhatsApp</h2></div>
+          <p class="g-intro" data-t="g.reorder.p">What’s running low, grouped by dealer.</p>
+          <ol class="g-steps">
+            <li data-t="g.reorder.s1">Check the quantities</li>
+            <li data-t="g.reorder.s2"><b>Send on WhatsApp</b></li>
+            <li data-t="g.reorder.s3"><b>Goods arrived</b> fills in Stock in</li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="shot"><img src="img/reorder.webp" width="2880" height="1800" loading="lazy" alt="Reorder screen grouped by dealer"></figure>
+          </div>
+        </section>
+
+      </div>
+
+      <div class="chapter">
+        <p class="eyebrow" data-t="ch.docs">Documents</p>
+
+        <section class="g-sec" id="letterhead">
+          <div class="g-title"><span class="num">11</span><h2 data-t="g.lh.h">Your letterhead</h2></div>
+          <p class="g-intro" data-t="g.lh.p">Set it once; every document uses it.</p>
+          <ol class="g-steps">
+            <li data-t="g.lh.s1">Upload a logo photo — background removed</li>
+            <li data-t="g.lh.s2">One line about what you sell</li>
+            <li data-t="g.lh.s3">Pick a colour</li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="crop"><img src="img/letterhead.webp" width="2048" height="1790" loading="lazy" alt="Letterhead setup: logo with background removed, a line, a colour, and a preview"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="estimates">
+          <div class="g-title"><span class="num">12</span><h2 data-t="g.est.h">Estimates and quotations</h2></div>
+          <p class="g-intro" data-t="g.est.p">Type on the left, see the page on the right.</p>
+          <ol class="g-steps">
+            <li data-t="g.est.s1">Type 3 letters — the customer fills in</li>
+            <li data-t="g.est.s2"><b>On rent</b>: qty × rate × days</li>
+            <li data-t="g.est.s3">Print, or save a PDF for WhatsApp</li>
+          </ol>
+          <div class="g-figs pair">
+            <figure class="shot"><img src="img/estimate-items.webp" width="2880" height="1800" loading="lazy" alt="Estimate editor next to the A4 preview"></figure>
+            <figure class="paper"><img src="img/estimate-page.webp" width="1586" height="2252" loading="lazy" alt="The finished estimate with items on rent for 15 days"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="a4">
+          <div class="g-title"><span class="num">13</span><h2 data-t="g.a4.h">A4 bills and letters</h2></div>
+          <p class="g-intro" data-t="g.a4.p">Any sale as a full page, on your letterhead.</p>
+          <ol class="g-steps">
+            <li data-t="g.a4.s1"><b>A4 bill</b>: pick a sale</li>
+            <li data-t="g.a4.s2"><b>Letter</b>: just type it</li>
+          </ol>
+          <div class="g-figs pair">
+            <figure class="shot"><img src="img/documents.webp" width="2880" height="1800" loading="lazy" alt="Documents: estimate, letter, A4 bill and the saved list"></figure>
+            <figure class="paper"><img src="img/a4-bill.webp" width="1586" height="2244" loading="lazy" alt="An A4 bill on the RJS Traders letterhead"></figure>
+          </div>
+        </section>
+
+      </div>
+
+      <div class="chapter">
+        <p class="eyebrow" data-t="ch.office">Back office</p>
+
+        <section class="g-sec" id="reports">
+          <div class="g-title"><span class="num">14</span><h2 data-t="g.reports.h">Reports, GST and day close</h2></div>
+          <p class="g-intro" data-t="g.reports.p">Sales, profit and GST on one screen.</p>
+          <ol class="g-steps">
+            <li data-t="g.reports.s1">Pick any dates</li>
+            <li data-t="g.reports.s2">GST summary for your accountant</li>
+            <li data-t="g.reports.s3"><b>Close day</b> checks the cash</li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="shot"><img src="img/reports.webp" width="2880" height="1800" loading="lazy" alt="Reports for 7 days: sales, bills, GST, profit and sales by day"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="staff">
+          <div class="g-title"><span class="num">15</span><h2 data-t="g.staff.h">Staff and PINs</h2></div>
+          <p class="g-intro" data-t="g.staff.p">Each person sees what their job needs.</p>
+          <ol class="g-steps">
+            <li data-t="g.staff.s1">Cashier, manager or owner</li>
+            <li data-t="g.staff.s2">Big discounts need a manager’s PIN</li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="shot"><img src="img/staff.webp" width="2880" height="1800" loading="lazy" alt="Staff list: owner, manager and cashier"></figure>
+          </div>
+        </section>
+
+        <section class="g-sec" id="backups">
+          <div class="g-title"><span class="num">16</span><h2 data-t="g.backup.h">Backups and updates</h2></div>
+          <p class="g-intro" data-t="g.backup.p">Automatic backups. Billing never stops.</p>
+          <ol class="g-steps">
+            <li data-t="g.backup.s1">Daily, and at day close</li>
+            <li data-t="g.backup.s2">Copy to a pen drive</li>
+            <li data-t="g.backup.s3">Updates wait for <b>Install now</b></li>
+          </ol>
+          <div class="g-figs ">
+            <figure class="shot"><img src="img/backups.webp" width="2880" height="1800" loading="lazy" alt="Settings, Backups"></figure>
+          </div>
+        </section>
+
+      </div>
+
+    </div>
+  </div>
+
+  <section class="g-end">
+    <div class="wrap">
+      <div class="final-panel">
+        <h2 data-t="g.end.h2">Ready to try it at your counter?</h2>
+        <p data-t="g.end.p">30 days free, with every feature. Stuck? Ask us on WhatsApp.</p>
+        <div class="cta-row center">
+          <a class="btn btn-light btn-lg" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="btn.download">Download for Windows</a>
+          <a class="btn btn-outline-light btn-lg" href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20want%20to%20know%20about%20Kanakku%20for%20my%20shop" data-t="btn.whatsapp">Ask on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="index.html"><img src="favicon.svg" alt="" width="24" height="24"><span>Kanakku</span></a>
+    <nav class="footer-links" aria-label="Pages">
+      <a href="index.html" data-t="footer.home">Home</a>
+      <a href="index.html#pricing" data-t="nav.pricing">Pricing</a>
+      <a href="index.html#faq" data-t="nav.faq">FAQ</a>
+    </nav>
+    <p data-t="footer.line">Billing and stock for Indian shops. Made in India.</p>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+<script>
+  // Highlight the section being read in the contents list, and keep it in view on phones.
+  (() => {
+    const links = new Map([...document.querySelectorAll('.toc a')].map((a) => [a.getAttribute('href').slice(1), a]));
+    let current = null;
+    const seen = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          const a = links.get(e.target.id);
+          if (!a || a === current) continue;
+          current?.classList.remove('on');
+          a.classList.add('on');
+          current = a;
+          const bar = a.closest('ol');
+          if (bar && bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
+        }
+      },
+      { rootMargin: '-30% 0px -60% 0px' },
+    );
+    document.querySelectorAll('.g-sec').forEach((s) => seen.observe(s));
+  })();
+</script>
+
+</body>
+</html>

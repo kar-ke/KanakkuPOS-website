@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="472" viewBox="0 0 1200 472" fill="none">
+  <defs>
+    <pattern id="bento-mesh" width="75" height="59" patternUnits="userSpaceOnUse">
+      <path d="M 75 0 L 0 0 0 59" fill="none" stroke="#E5EBE8" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="472" fill="url(#bento-mesh)"/>
+</svg>

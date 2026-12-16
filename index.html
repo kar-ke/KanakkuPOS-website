@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-t="home.title">Kanakku — billing and stock for Indian shops</title>
+  <meta name="description" content="Offline billing, GST invoices, stock and estimates on your own letterhead for grocery, supermarket, hardware, construction and bakery shops. Runs on your own Windows computer. ₹4,999 a year. 30 days free.">
+  <meta name="theme-color" content="#146c46">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Kanakku — billing that never stops">
+  <meta property="og:description" content="Offline billing, GST, stock and estimates for Indian shops. ₹4,999 a year. 30 days free.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Kanakku home">
+      <img src="favicon.svg" alt="" width="32" height="32">
+      <span>Kanakku</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#features" data-t="nav.features">Features</a>
+      <a href="#documents" data-t="nav.documents">Documents</a>
+      <a href="#tour" data-t="nav.tour">Tour</a>
+      <a href="#pricing" data-t="nav.pricing">Pricing</a>
+      <a href="#faq" data-t="nav.faq">FAQ</a>
+      <a href="guide.html" data-t="nav.guide">Walkthrough</a>
+    </nav>
+    <button class="lang-btn" type="button" data-lang-toggle lang="ta">தமிழ்</button>
+    <a class="btn btn-primary btn-sm" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="nav.download">Download</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+      <svg class="i-open" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="i-close" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menu" hidden>
+    <div class="wrap">
+      <a href="guide.html" class="menu-guide" data-t="nav.guide">Walkthrough</a>
+      <a href="#features" data-t="nav.features">Features</a>
+      <a href="#documents" data-t="nav.documents">Documents</a>
+      <a href="#tour" data-t="nav.tour">Tour</a>
+      <a href="#pricing" data-t="nav.pricing">Pricing</a>
+      <a href="#faq" data-t="nav.faq">FAQ</a>
+      <a class="btn btn-primary btn-lg block" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="btn.download">Download for Windows</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="glow" aria-hidden="true">
+      <span class="glow-layer glow-green"></span>
+      <span class="glow-layer glow-peach"></span>
+      <span class="glow-layer glow-wash"></span>
+    </div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow" data-t="hero.eyebrow">BILLING · STOCK · GST - FOR INDIAN SHOPS</p>
+      <h1 data-t="hero.h1">Billing that keeps going,<br class="hero-br"> Even when the internet doesn't</h1>
+      <p class="lede" data-t="hero.lede">Kanakku runs on your shop's own Windows computer. Scan, weigh, bill and print in seconds and your data never leaves the shop.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 5.1 10.4 4v7.1H3zm0 13.8 7.4 1.1v-7H3zm8.2 1.2L21 21.5V13h-9.8zM11.2 3.9V11H21V2.5z"/></svg>
+          <span data-t="btn.download">Download for Windows</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20want%20to%20know%20about%20Kanakku%20for%20my%20shop">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+          <span data-t="btn.whatsapp">Ask on WhatsApp</span>
+        </a>
+      </div>
+
+      <div class="showcase">
+        <figure class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>Sri Lakshmi Stores — Counter 1</span></div>
+          <img src="img/billing.webp" width="2880" height="1800" fetchpriority="high"
+               alt="The billing screen: eight items on the bill, loose rice weighed at 2.35 kg, total ₹1,156">
+        </figure>
+        <figure class="float float-pay">
+          <img src="img/pay-upi.webp" width="1152" height="1178" alt="Payment window showing a UPI QR code for ₹1,156">
+        </figure>
+        <figure class="float float-receipt">
+          <img src="img/receipt.webp" width="604" height="1368" alt="The printed GST tax invoice for the same ₹1,156 bill">
+        </figure>
+        <span class="tag tag-weigh" aria-hidden="true" data-t="hero.tag1">2.35 kg · weighed</span>
+        <span class="tag tag-saved" aria-hidden="true" data-t="hero.tag2">No internet needed</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="promise">
+    <div class="promise-bg" aria-hidden="true"></div>
+    <div class="wrap promise-wrap">
+      <div class="promise-copy">
+        <p class="promise-eyebrow" data-t="promise.eyebrow">Offline-first billing</p>
+        <h2 data-t="promise.h2">Billing never stops.</h2>
+        <p data-t="promise.p">Keep selling, refunding and collecting khata even without internet. Your data syncs automatically when you're back online.</p>
+      </div>
+      <div class="promise-stage">
+        <div class="promise-pill pill-tl">
+          <span class="pill-ico" aria-hidden="true">₹</span>
+          <span class="pill-text">
+            <strong class="pill-title" data-t="promise.pill1.t">Auto-syncs</strong>
+            <span class="pill-sub" data-t="promise.pill1.s">Simple Pricing</span>
+          </span>
+        </div>
+        <div class="promise-printer-wrap">
+          <img class="promise-printer" src="img/thermal-printer.png" width="718" height="731" loading="lazy"
+               alt="Thermal receipt printer printing a Kanakku Stores bill with UPI QR code">
+        </div>
+        <div class="promise-pill pill-tr">
+          <span class="pill-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M2 2l20 20"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 4.17-2.65"/><path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76"/><path d="M16.85 11.25a10 10 0 0 1 2.22 1.68"/><path d="M5 13a10 10 0 0 1 5.24-2.76"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+          </span>
+          <span class="pill-text">
+            <strong class="pill-title" data-t="promise.pill2.t">Works offline</strong>
+            <span class="pill-sub" data-t="promise.pill2.s">No internet needed.</span>
+          </span>
+        </div>
+        <div class="promise-pill pill-bl">
+          <span class="pill-ico" aria-hidden="true">₹</span>
+          <span class="pill-text">
+            <strong class="pill-title" data-t="promise.pill3.t">Auto-syncs</strong>
+            <span class="pill-sub" data-t="promise.pill3.s">Simple Pricing</span>
+          </span>
+        </div>
+        <div class="promise-pill pill-br">
+          <span class="pill-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+          </span>
+          <span class="pill-text">
+            <strong class="pill-title" data-t="promise.pill4.t">30 day Free trial</strong>
+            <span class="pill-sub" data-t="promise.pill4.s">30 days free trial</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="counter-section">
+    <div class="counter-wrap">
+      <div class="counter-head">
+        <p class="counter-eyebrow">EVERYTHING AT THE COUNTER</p>
+        <h2 class="counter-title">One screen for the queue.<br>Everything else stays out of the way.</h2>
+      </div>
+      <div class="counter-cards">
+        <div class="counter-row counter-row-1">
+          <article class="counter-card counter-card-ab">
+            <div class="counter-panel counter-panel-a">
+              <img class="counter-mesh counter-mesh-a" src="img/bento-mesh.svg" alt="" aria-hidden="true">
+              <!-- MOCKUP: replace with Payment image -->
+              <div class="counter-mockup counter-mockup-a" aria-hidden="true"></div>
+            </div>
+            <div class="counter-copy counter-copy-ab">
+              <h3 class="counter-card-title">Every way to pay</h3>
+              <p class="counter-card-body">Cash, UPI QR, card or khata or split one bill across several.<br class="counter-br"> The QR carries the exact amount, so nobody types it wrong.</p>
+            </div>
+          </article>
+          <article class="counter-card counter-card-ab">
+            <div class="counter-panel counter-panel-b">
+              <img class="counter-mesh" src="img/bento-mesh.svg" alt="" aria-hidden="true">
+              <!-- MOCKUP: replace with Khata ledger image -->
+              <div class="counter-mockup counter-mockup-b" aria-hidden="true"></div>
+            </div>
+            <div class="counter-copy counter-copy-ab">
+              <h3 class="counter-card-title">Khata that never forgets</h3>
+              <p class="counter-card-body">Every credit bill lands in the customer's ledger. See who owes<br class="counter-br"> what, and take it back in cash or UPI.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="counter-row counter-row-2">
+          <article class="counter-card counter-card-cd">
+            <div class="counter-panel counter-panel-c">
+              <img class="counter-mesh" src="img/bento-mesh.svg" alt="" aria-hidden="true">
+              <!-- MOCKUP: replace with GST summary image -->
+              <div class="counter-mockup counter-mockup-c" aria-hidden="true"></div>
+            </div>
+            <div class="counter-copy counter-copy-cd">
+              <h3 class="counter-card-title">GST your accountant can file</h3>
+              <p class="counter-card-body">A proper tax invoice on every bill, and a rate-<br class="counter-br">wise summary with CGST and SGST download<br class="counter-br"> it as a file for GSTR- 1 and 3B.</p>
+            </div>
+          </article>
+          <article class="counter-card counter-card-cd">
+            <div class="counter-panel counter-panel-d">
+              <img class="counter-mesh" src="img/bento-mesh.svg" alt="" aria-hidden="true">
+              <!-- MOCKUP: replace with Sales chart image -->
+              <div class="counter-mockup counter-mockup-d" aria-hidden="true"></div>
+            </div>
+            <div class="counter-copy counter-copy-cd">
+              <h3 class="counter-card-title">Know your busy days</h3>
+              <p class="counter-card-body">Sales by day or by hour, money by payment type, top sellers and profit<br class="counter-br"> for today, this month, or any dates you pick.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="counter-row counter-row-3">
+          <article class="counter-card counter-card-e">
+            <div class="counter-copy counter-copy-e">
+              <h3 class="counter-card-title">Running low?<br class="counter-br"> Order on WhatsApp.</h3>
+              <p class="counter-card-body">Kanakku lists what's below your warning<br class="counter-br"> level, grouped by dealer, with sensible<br class="counter-br"> quantities. One tap sends the order.</p>
+            </div>
+            <div class="counter-panel counter-panel-e">
+              <img class="counter-mesh" src="img/bento-mesh.svg" alt="" aria-hidden="true">
+              <!-- MOCKUP: replace with Reorder list image -->
+              <div class="counter-mockup counter-mockup-e" aria-hidden="true"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="documents" class="docs">
+    <div class="wrap docs-inner">
+      <div class="docs-copy">
+        <p class="eyebrow" data-t="docs.eyebrow">New · Documents</p>
+        <h2 class="section-title" data-t="docs.h2">Estimates and bills on your own letterhead.</h2>
+        <p class="lede-sm" data-t="docs.p">Make an estimate or quotation in a minute. Print it, or save it as a PDF and send it on WhatsApp — with your logo, your colour and your terms.</p>
+        <ul class="ticks">
+          <li data-t="docs.t1">Upload a photo of your logo. The background is removed for you.</li>
+          <li data-t="docs.t2">Construction shops: put centering sheets and props on rent, charged by the day.</li>
+          <li data-t="docs.t3">Size and piece count next to the weight, for rods and rings.</li>
+          <li data-t="docs.t4">Customers are remembered. Type three letters next time.</li>
+          <li data-t="docs.t5">Any sale as a full-page A4 bill, and letters on the same letterhead.</li>
+        </ul>
+        <a class="more-link" href="guide.html#estimates" data-t="docs.more">See how it works, step by step →</a>
+      </div>
+      <div class="docs-art">
+        <figure class="paper paper-back"><img src="img/a4-bill.webp" width="1586" height="2244" loading="lazy" alt="A full-page A4 bill for RJS Traders"></figure>
+        <figure class="paper paper-front"><img src="img/estimate-page.webp" width="1586" height="2252" loading="lazy" alt="An estimate on the RJS Traders letterhead: cement, steel, rings with size and count, and centering sheets and props on rent for 15 days"></figure>
+        <span class="badge-rent" aria-hidden="true" data-t="docs.badge">Centering · 15 days on rent</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="tour" class="tour">
+    <div class="wrap">
+      <p class="eyebrow" data-t="tour.eyebrow">See it for yourself</p>
+      <h2 class="section-title" data-t="tour.title">A quick look around the shop.</h2>
+      <div class="tabs" role="tablist" aria-label="Screens">
+        <button role="tab" aria-selected="true" aria-controls="panel-billing" id="tab-billing" data-t="tab.billing">Billing</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-products" id="tab-products" tabindex="-1" data-t="tab.products">Products</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-stockin" id="tab-stockin" tabindex="-1" data-t="tab.stockin">Stock in</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-documents" id="tab-documents" tabindex="-1" data-t="tab.documents">Documents</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-reports" id="tab-reports" tabindex="-1" data-t="tab.reports">Reports</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-bills" id="tab-bills" tabindex="-1" data-t="tab.bills">Bills</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-reorder" id="tab-reorder" tabindex="-1" data-t="tab.reorder">Reorder</button>
+      </div>
+      <div class="tour-frame">
+        <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>Kanakku</span></div>
+        <figure role="tabpanel" id="panel-billing" aria-labelledby="tab-billing">
+          <img src="img/billing.webp" width="2880" height="1800" loading="lazy" alt="Billing screen with product tiles and the current bill">
+          <figcaption data-t="cap.billing">Tap a tile, scan a barcode or type a code. The bill stays put if you switch screens — or the power goes.</figcaption>
+        </figure>
+        <figure role="tabpanel" id="panel-products" aria-labelledby="tab-products" hidden>
+          <img src="img/products.webp" width="2880" height="1800" loading="lazy" alt="Products list with price, MRP, GST rate and stock">
+          <figcaption data-t="cap.products">Price, MRP, GST and stock for every item. Low stock is flagged. Edit the whole list in Excel if you prefer.</figcaption>
+        </figure>
+        <figure role="tabpanel" id="panel-stockin" aria-labelledby="tab-stockin" hidden>
+          <img src="img/stockin.webp" width="2880" height="1800" loading="lazy" alt="Stock in: a delivery from Murugan Traders with two items, quantities and rates">
+          <figcaption data-t="cap.stockin">A dealer's delivery in one go: each item with its quantity and rate, then Save.</figcaption>
+        </figure>
+        <figure role="tabpanel" id="panel-documents" aria-labelledby="tab-documents" hidden>
+          <img src="img/estimate-items.webp" width="2880" height="1800" loading="lazy" alt="Estimate editor with item lines on the left and the A4 page preview on the right">
+          <figcaption data-t="cap.documents">An estimate with items on rent, and the A4 page exactly as it prints, side by side.</figcaption>
+        </figure>
+        <figure role="tabpanel" id="panel-reports" aria-labelledby="tab-reports" hidden>
+          <img src="img/reports.webp" width="2880" height="1800" loading="lazy" alt="Reports for the last seven days: net sales, bills, GST collected and profit">
+          <figcaption data-t="cap.reports">Net sales, GST collected and gross profit at a glance, with the day's cash checked against the drawer at close.</figcaption>
+        </figure>
+        <figure role="tabpanel" id="panel-bills" aria-labelledby="tab-bills" hidden>
+          <img src="img/bills.webp" width="2880" height="1800" loading="lazy" alt="Today's bills with time, customer, payment type and amount">
+          <figcaption data-t="cap.bills">Every bill, searchable by number, name or phone. Reprint it, or take items back as a return.</figcaption>
+        </figure>
+        <figure role="tabpanel" id="panel-reorder" aria-labelledby="tab-reorder" hidden>
+          <img src="img/reorder.webp" width="2880" height="1800" loading="lazy" alt="Reorder screen grouping low-stock items by dealer">
+          <figcaption data-t="cap.reorder">What's running low, grouped by dealer, ready to send on WhatsApp.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps">
+    <div class="wrap">
+      <p class="eyebrow" data-t="steps.eyebrow">Up and billing in an afternoon</p>
+      <h2 class="section-title" data-t="steps.title">Three steps. No technician needed.</h2>
+      <ol class="step-list">
+        <li>
+          <span class="num">1</span>
+          <h3 data-t="step1.h">Download and install</h3>
+          <p data-t="step1.p">One file. It starts by itself whenever the computer is switched on.</p>
+        </li>
+        <li>
+          <span class="num">2</span>
+          <h3 data-t="step2.h">Add your products</h3>
+          <p data-t="step2.p">Type them in, or fill our Excel sheet and import the whole shop at once.</p>
+        </li>
+        <li>
+          <span class="num">3</span>
+          <h3 data-t="step3.h">Start billing</h3>
+          <p data-t="step3.p">Connect your printer and scanner. Your first bill takes about a minute.</p>
+        </li>
+      </ol>
+
+      <aside class="smartscreen">
+        <div class="ss-shot" aria-hidden="true">
+          <p class="ss-title">Windows protected your PC</p>
+          <p class="ss-text">Microsoft Defender SmartScreen prevented an unrecognised app from starting…</p>
+          <p class="ss-link">More info</p>
+          <div class="ss-btns"><span class="ss-run">Run anyway</span><span>Don't run</span></div>
+        </div>
+        <div>
+          <h3 data-t="ss.h">Seeing a blue “Windows protected your PC” screen?</h3>
+          <p data-t="ss.p">That's normal for new software from a small company. Click <strong>More info</strong>, then <strong>Run anyway</strong>. The same screen may appear when you install an update.</p>
+        </div>
+      </aside>
+      <p class="steps-more" data-t="steps.more">Want the full tour first? <a class="more-link" href="guide.html">See every screen, step by step →</a></p>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div class="wrap">
+      <p class="eyebrow center" data-t="price.eyebrow">Pricing</p>
+      <h2 class="section-title center" data-t="price.title">One price. Every feature.</h2>
+      <div class="price-card">
+        <p class="price"><span class="rupee">₹</span>4,999<small data-t="price.per">/ year</small></p>
+        <p class="price-sub" data-t="price.sub">for one shop, one billing counter — less than ₹14 a day</p>
+        <ul class="ticks">
+          <li data-t="price.t1">Every feature, every shop type</li>
+          <li data-t="price.t2">Every update, installed when you choose</li>
+          <li data-t="price.t3">Help on WhatsApp when you're stuck</li>
+          <li data-t="price.t5">More counters? ₹3,000 each, paid once — your yearly price stays ₹4,999</li>
+          <li data-t="price.t4">15 days' grace to renew — and billing never stops</li>
+        </ul>
+        <a class="btn btn-primary btn-lg block" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="price.start">Start 30 days free</a>
+        <a class="price-alt" href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20want%20to%20buy%20Kanakku%20for%20my%20shop" data-t="price.buy">Ready to buy? Message us on WhatsApp →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="wrap narrow">
+      <h2 class="section-title" data-t="faq.title">Questions shopkeepers ask</h2>
+      <details>
+        <summary data-t="faq.q1">Do I need internet?</summary>
+        <p data-t="faq.a1">No. Billing, printing, stock and reports all work with no internet at all. Kanakku only goes online once a day to check whether there's an update.</p>
+      </details>
+      <details>
+        <summary data-t="faq.q2">What computer do I need?</summary>
+        <p data-t="faq.a2">Any Windows 10 or 11 computer. Phones and tablets on your shop's Wi-Fi can open Kanakku too, but it has to be installed on a Windows computer.</p>
+      </details>
+      <details>
+        <summary data-t="faq.q9">Can I bill from more than one counter?</summary>
+        <p data-t="faq.a9">Yes. Kanakku runs on your main computer, and other computers, phones or tablets on the shop's network bill from it — same stock, same bills, same khata. Each extra counter costs ₹3,000, paid once. Your yearly renewal stays ₹4,999, and the extra counters are added to your shop's one licence key, so there's nothing to install or renew on them separately.</p>
+      </details>
+      <details>
+        <summary data-t="faq.q6">Can I make estimates and quotations?</summary>
+        <p data-t="faq.a6">Yes. Documents makes estimates, quotations, letters and full-page A4 bills on your own letterhead, with your logo. Print them, or save a PDF to send on WhatsApp. Construction shops can add items on rent, charged by the day.</p>
+      </details>
+      <details>
+        <summary data-t="faq.q7">What if I don't have a printer yet?</summary>
+        <p data-t="faq.a7">Bill anyway. Every bill is saved, and the screen tells you nothing was printed. Connect a printer later and print any old bill from Bills.</p>
+      </details>
+      <details>
+        <summary data-t="faq.q3">What happens if I don't renew?</summary>
+        <p data-t="faq.a3">The day your year ends, updates stop. For the next 15 days nothing else changes, so there's time to renew. After that, reports, the GST summary, reorder, Excel import and staff settings lock until you enter a new licence key — and all of it comes back the moment you do. Billing, refunds, khata and the automatic daily backups never stop, renewed or not.</p>
+      </details>
+      <details>
+        <summary data-t="faq.q4">My computer broke. Is my data gone?</summary>
+        <p data-t="faq.a4">No, as long as you kept the daily backup on a pen drive. Install Kanakku on the new computer and restore from that file in Settings.</p>
+      </details>
+      <details>
+        <summary data-t="faq.q5">Does it confirm UPI payments?</summary>
+        <p data-t="faq.a5">Kanakku shows your UPI QR on the bill. Check that the money arrived on your phone or sound box as you do today.</p>
+      </details>
+      <details>
+        <summary data-t="faq.q8">Is it right for every kind of shop?</summary>
+        <p data-t="faq.a8">It's made for shops that sell over a counter: grocery, supermarket, hardware, construction materials and bakeries. It isn't built for restaurants, pharmacies, salons or clothing stores yet.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="final-panel">
+        <h2 data-t="final.h2">Try it at your counter this week.</h2>
+        <p data-t="final.p">30 days free. If it isn't faster than what you use now, just uninstall it.</p>
+        <div class="cta-row center">
+          <a class="btn btn-light btn-lg" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="btn.download">Download for Windows</a>
+          <a class="btn btn-outline-light btn-lg" href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20want%20to%20know%20about%20Kanakku%20for%20my%20shop" data-t="btn.whatsapp">Ask on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="#top"><img src="favicon.svg" alt="" width="24" height="24"><span>Kanakku</span></a>
+    <nav class="footer-links" aria-label="Pages">
+      <a href="guide.html" data-t="footer.guide">Walkthrough</a>
+      <a href="#pricing" data-t="nav.pricing">Pricing</a>
+      <a href="#faq" data-t="nav.faq">FAQ</a>
+    </nav>
+    <p data-t="footer.line">Billing and stock for Indian shops. Made in India.</p>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+<script>
+  (() => {
+    const tabs = [...document.querySelectorAll('[role=tab]')];
+    const select = (tab) => {
+      for (const t of tabs) {
+        const on = t === tab;
+        t.setAttribute('aria-selected', on);
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      }
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => select(t));
+      t.addEventListener('keydown', (e) => {
+        const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (!step) return;
+        const next = tabs[(i + step + tabs.length) % tabs.length];
+        select(next);
+        next.focus();
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
