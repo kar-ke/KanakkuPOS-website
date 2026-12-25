@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Anek+Tamil:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,14 +24,27 @@
       <span>Kanakku</span>
     </a>
     <nav class="nav-links" aria-label="Sections">
-      <a href="#features" data-t="nav.features">Features</a>
-      <a href="#documents" data-t="nav.documents">Documents</a>
-      <a href="#tour" data-t="nav.tour">Tour</a>
       <a href="#pricing" data-t="nav.pricing">Pricing</a>
       <a href="#faq" data-t="nav.faq">FAQ</a>
-      <a href="guide.html" data-t="nav.guide">Walkthrough</a>
+      <a href="guide.html" data-t="nav.guide">Documentation</a>
     </nav>
-    <button class="lang-btn" type="button" data-lang-toggle lang="ta">தமிழ்</button>
+    <div class="lang-menu" data-lang-menu>
+      <button class="lang-btn lang-pill" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language: English" data-lang-trigger>
+        <span class="lang-pill-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+        </span>
+        <span class="lang-pill-divider" aria-hidden="true"></span>
+        <span class="lang-pill-right">
+          <span data-lang-label>Eng</span>
+          <svg class="lang-pill-chevron" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+        </span>
+      </button>
+      <ul class="lang-dropdown" role="listbox" aria-label="Language" hidden>
+        <li role="option" data-lang-option="en" aria-selected="true" tabindex="-1">English</li>
+        <li role="option" data-lang-option="ta" aria-selected="false" tabindex="-1" lang="ta">தமிழ்</li>
+        <li role="option" data-lang-option="hi" aria-selected="false" tabindex="-1" lang="hi">हिन्दी</li>
+      </ul>
+    </div>
     <a class="btn btn-primary btn-sm" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="nav.download">Download</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
       <svg class="i-open" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -40,10 +53,7 @@
   </div>
   <nav class="mobile-menu" id="mobile-menu" aria-label="Menu" hidden>
     <div class="wrap">
-      <a href="guide.html" class="menu-guide" data-t="nav.guide">Walkthrough</a>
-      <a href="#features" data-t="nav.features">Features</a>
-      <a href="#documents" data-t="nav.documents">Documents</a>
-      <a href="#tour" data-t="nav.tour">Tour</a>
+      <a href="guide.html" class="menu-guide" data-t="nav.guide">Documentation</a>
       <a href="#pricing" data-t="nav.pricing">Pricing</a>
       <a href="#faq" data-t="nav.faq">FAQ</a>
       <a class="btn btn-primary btn-lg block" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="btn.download">Download for Windows</a>
@@ -152,8 +162,7 @@
           <article class="counter-card counter-card-ab">
             <div class="counter-panel counter-panel-a">
               <img class="counter-mesh counter-mesh-a" src="img/bento-mesh.svg" alt="" aria-hidden="true">
-              <!-- MOCKUP: replace with Payment image -->
-              <div class="counter-mockup counter-mockup-a" aria-hidden="true"></div>
+              <img class="counter-mockup counter-mockup-a" src="img/Every_way_to_pay_10624e21.png" alt="Payment screen with UPI QR" loading="lazy" decoding="async">
             </div>
             <div class="counter-copy counter-copy-ab">
               <h3 class="counter-card-title">Every way to pay</h3>
@@ -163,8 +172,7 @@
           <article class="counter-card counter-card-ab">
             <div class="counter-panel counter-panel-b">
               <img class="counter-mesh" src="img/bento-mesh.svg" alt="" aria-hidden="true">
-              <!-- MOCKUP: replace with Khata ledger image -->
-              <div class="counter-mockup counter-mockup-b" aria-hidden="true"></div>
+              <img class="counter-mockup counter-mockup-b" src="img/Khata_that_never_forgets_8edbe559.png" alt="Customer khata ledger showing credit history" loading="lazy" decoding="async">
             </div>
             <div class="counter-copy counter-copy-ab">
               <h3 class="counter-card-title">Khata that never forgets</h3>
@@ -177,8 +185,7 @@
           <article class="counter-card counter-card-cd">
             <div class="counter-panel counter-panel-c">
               <img class="counter-mesh" src="img/bento-mesh.svg" alt="" aria-hidden="true">
-              <!-- MOCKUP: replace with GST summary image -->
-              <div class="counter-mockup counter-mockup-c" aria-hidden="true"></div>
+              <img class="counter-mockup counter-mockup-c" src="img/GST_your_accountant_can_file_06af700c.png" alt="Rate-wise GST summary table with CGST and SGST" loading="lazy" decoding="async">
             </div>
             <div class="counter-copy counter-copy-cd">
               <h3 class="counter-card-title">GST your accountant can file</h3>
@@ -188,8 +195,7 @@
           <article class="counter-card counter-card-cd">
             <div class="counter-panel counter-panel-d">
               <img class="counter-mesh" src="img/bento-mesh.svg" alt="" aria-hidden="true">
-              <!-- MOCKUP: replace with Sales chart image -->
-              <div class="counter-mockup counter-mockup-d" aria-hidden="true"></div>
+              <img class="counter-mockup counter-mockup-d" src="img/Know_your_busy_days_fd47b577.png" alt="Sales by day bar chart" loading="lazy" decoding="async">
             </div>
             <div class="counter-copy counter-copy-cd">
               <h3 class="counter-card-title">Know your busy days</h3>
@@ -206,8 +212,7 @@
             </div>
             <div class="counter-panel counter-panel-e">
               <img class="counter-mesh" src="img/bento-mesh.svg" alt="" aria-hidden="true">
-              <!-- MOCKUP: replace with Reorder list image -->
-              <div class="counter-mockup counter-mockup-e" aria-hidden="true"></div>
+              <img class="counter-mockup counter-mockup-e" src="img/Running_low___Order_on_WhatsApp._accacaec.png" alt="Low stock dealer reorder list with Send on WhatsApp button" loading="lazy" decoding="async">
             </div>
           </article>
         </div>
@@ -215,25 +220,39 @@
     </div>
   </section>
 
-  <section id="documents" class="docs">
-    <div class="wrap docs-inner">
-      <div class="docs-copy">
-        <p class="eyebrow" data-t="docs.eyebrow">New · Documents</p>
-        <h2 class="section-title" data-t="docs.h2">Estimates and bills on your own letterhead.</h2>
-        <p class="lede-sm" data-t="docs.p">Make an estimate or quotation in a minute. Print it, or save it as a PDF and send it on WhatsApp — with your logo, your colour and your terms.</p>
-        <ul class="ticks">
-          <li data-t="docs.t1">Upload a photo of your logo. The background is removed for you.</li>
-          <li data-t="docs.t2">Construction shops: put centering sheets and props on rent, charged by the day.</li>
-          <li data-t="docs.t3">Size and piece count next to the weight, for rods and rings.</li>
-          <li data-t="docs.t4">Customers are remembered. Type three letters next time.</li>
-          <li data-t="docs.t5">Any sale as a full-page A4 bill, and letters on the same letterhead.</li>
-        </ul>
-        <a class="more-link" href="guide.html#estimates" data-t="docs.more">See how it works, step by step →</a>
-      </div>
-      <div class="docs-art">
-        <figure class="paper paper-back"><img src="img/a4-bill.webp" width="1586" height="2244" loading="lazy" alt="A full-page A4 bill for RJS Traders"></figure>
-        <figure class="paper paper-front"><img src="img/estimate-page.webp" width="1586" height="2252" loading="lazy" alt="An estimate on the RJS Traders letterhead: cement, steel, rings with size and count, and centering sheets and props on rent for 15 days"></figure>
-        <span class="badge-rent" aria-hidden="true" data-t="docs.badge">Centering · 15 days on rent</span>
+  <section class="essentials" aria-labelledby="essentials-heading">
+    <div class="essentials-head">
+      <h2 id="essentials-heading" class="essentials-heading">The essentials, covered.</h2>
+    </div>
+    <div class="essentials-band">
+      <div class="essentials-grid">
+        <div class="essentials-rail-left" aria-hidden="true"></div>
+
+        <article class="essentials-card">
+          <div class="essentials-art">
+            <img src="img/Scan__weigh__done_8c5e9e3f.png" alt="Barcode scanner illustration" width="240" height="240" loading="lazy" decoding="async">
+          </div>
+          <h3 class="essentials-title">Scan, weigh, done</h3>
+          <p class="essentials-body">Barcodes, loose items by weight or by rupee amount, and weighing-scale labels. Hold a bill and serve the next customer.</p>
+        </article>
+
+        <article class="essentials-card">
+          <div class="essentials-art">
+            <img src="img/Your_data__safe_787d96b5.png" alt="Padlock illustration" width="240" height="240" loading="lazy" decoding="async">
+          </div>
+          <h3 class="essentials-title">Your data, safe</h3>
+          <p class="essentials-body">Everything stays on your computer. Automatic backups every day and at day close, plus a copy to a pen drive.</p>
+        </article>
+
+        <article class="essentials-card">
+          <div class="essentials-art">
+            <img src="img/Staff___counters_60f87034.png" alt="Billing counter illustration" width="240" height="240" loading="lazy" decoding="async">
+          </div>
+          <h3 class="essentials-title">Staff &amp; counters</h3>
+          <p class="essentials-body">Cashier and owner roles, discounts that need the owner’s PIN, and extra billing counters over your shop’s Wi-Fi.</p>
+        </article>
+
+        <div class="essentials-rail-right" aria-hidden="true"></div>
       </div>
     </div>
   </section>
@@ -437,6 +456,44 @@
     });
   })();
 </script>
+
+<template id="doc-modal-template">
+  <div class="doc-modal-backdrop" id="doc-modal" hidden>
+    <div class="doc-modal" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title">
+      <button class="doc-modal-close" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+        <span>close</span>
+      </button>
+      <div class="doc-modal-panel">
+        <div class="doc-modal-grid" aria-hidden="true"></div>
+        <div class="doc-modal-copy">
+          <p class="doc-modal-eyebrow">NEW &middot; DOCUMENTS</p>
+          <h2 class="doc-modal-title" id="doc-modal-title">Estimates and bills on your<br>own letterhead.</h2>
+          <p class="doc-modal-lede">Make an estimate or quotation in a minute. Print it, or save it as a PDF and send it on WhatsApp, with your logo, your colour and your terms.</p>
+          <ul class="doc-modal-list">
+            <li>Upload a photo of your logo. The background is removed for you.</li>
+            <li>Customers are remembered. Type three letters next time.</li>
+            <li>Any sale as a full-page A4 bill, and letters on the same letterhead.</li>
+          </ul>
+          <a class="doc-modal-cta" href="guide.html#estimates">
+            <span>See how it works, step by step</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+        <div class="doc-modal-docs" aria-hidden="true">
+          <figure class="doc-modal-doc doc-modal-bill">
+            <img src="img/a4-bill.webp" width="1586" height="2244" alt="" decoding="async">
+          </figure>
+          <figure class="doc-modal-doc doc-modal-estimate">
+            <img src="img/estimate-page.webp" width="1586" height="2252" alt="" decoding="async">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
 
 </body>
 </html>

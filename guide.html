@@ -11,7 +11,7 @@
   <meta property="og:type" content="article">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Anek+Tamil:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -23,13 +23,27 @@
       <span>Kanakku</span>
     </a>
     <nav class="nav-links" aria-label="Pages">
-      <a href="index.html#features" data-t="nav.features">Features</a>
-      <a href="index.html#documents" data-t="nav.documents">Documents</a>
       <a href="index.html#pricing" data-t="nav.pricing">Pricing</a>
       <a href="index.html#faq" data-t="nav.faq">FAQ</a>
-      <a href="guide.html" class="active" aria-current="page" data-t="nav.guide">Walkthrough</a>
+      <a href="guide.html" class="active" aria-current="page" data-t="nav.guide">Documentation</a>
     </nav>
-    <button class="lang-btn" type="button" data-lang-toggle lang="ta">தமிழ்</button>
+    <div class="lang-menu" data-lang-menu>
+      <button class="lang-btn lang-pill" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language: English" data-lang-trigger>
+        <span class="lang-pill-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+        </span>
+        <span class="lang-pill-divider" aria-hidden="true"></span>
+        <span class="lang-pill-right">
+          <span data-lang-label>Eng</span>
+          <svg class="lang-pill-chevron" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+        </span>
+      </button>
+      <ul class="lang-dropdown" role="listbox" aria-label="Language" hidden>
+        <li role="option" data-lang-option="en" aria-selected="true" tabindex="-1">English</li>
+        <li role="option" data-lang-option="ta" aria-selected="false" tabindex="-1" lang="ta">தமிழ்</li>
+        <li role="option" data-lang-option="hi" aria-selected="false" tabindex="-1" lang="hi">हिन्दी</li>
+      </ul>
+    </div>
     <a class="btn btn-primary btn-sm" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="nav.download">Download</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
       <svg class="i-open" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -39,9 +53,7 @@
   <nav class="mobile-menu" id="mobile-menu" aria-label="Menu" hidden>
     <div class="wrap">
       <a href="index.html" data-t="footer.home">Home</a>
-      <a href="guide.html" class="active" aria-current="page" data-t="nav.guide">Walkthrough</a>
-      <a href="index.html#features" data-t="nav.features">Features</a>
-      <a href="index.html#documents" data-t="nav.documents">Documents</a>
+      <a href="guide.html" class="active" aria-current="page" data-t="nav.guide">Documentation</a>
       <a href="index.html#pricing" data-t="nav.pricing">Pricing</a>
       <a href="index.html#faq" data-t="nav.faq">FAQ</a>
       <a class="btn btn-primary btn-lg block" href="https://github.com/DafinEdison/pos-releases/releases/latest/download/RetailPOS-Setup.exe" data-t="btn.download">Download for Windows</a>

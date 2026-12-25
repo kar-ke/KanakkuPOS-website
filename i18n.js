@@ -23,7 +23,7 @@ const TA = {
   /* ---------- home ---------- */
   'home.title': 'Kanakku — இந்தியக் கடைகளுக்கான பில்லிங், ஸ்டாக்',
   'hero.eyebrow': 'பில் · ஸ்டாக் · GST - இந்தியக் கடைகளுக்காக',
-  'hero.h1': 'இன்டர்நெட் இல்லாவிட்டாலும் <span class="nowrap">நிற்காத பில்லிங்.</span>',
+  'hero.h1': 'இன்டர்நெட் இல்லாவிட்டாலும்<br><span class="nowrap">நிற்காத பில்லிங்.</span>',
   'hero.lede': 'Kanakku உங்கள் கடையின் சொந்த Windows கம்ப்யூட்டரிலேயே இயங்கும். ஸ்கேன், எடை, பில், பிரிண்ட் சில நொடிகளில். உங்கள் கணக்கு விவரங்கள் கடையை விட்டு வெளியே போகாது.',
   'hero.fine': '30 நாள் இலவசம் · கார்டு வேண்டாம், பதிவு வேண்டாம் · Windows 10 அல்லது 11',
   'hero.guide': 'புதியவரா? ஒவ்வொரு திரையையும் படிப்படியாகப் பாருங்கள் →',
@@ -260,43 +260,379 @@ const TA = {
   'g.end.p': '30 நாள் இலவசம், எல்லா வசதிகளுடன். சிக்கல் என்றால் WhatsApp-ல் கேளுங்கள்.',
 };
 
+const HI = {
+  /* ---------- shared: nav, buttons, footer ---------- */
+  'nav.features': 'सुविधाएँ',
+  'nav.documents': 'दस्तावेज़',
+  'nav.tour': 'झलक',
+  'nav.pricing': 'कीमत',
+  'nav.faq': 'सवाल',
+  'nav.guide': 'दस्तावेज़',
+  'nav.download': 'डाउनलोड',
+  'btn.download': 'Windows के लिए डाउनलोड',
+  'btn.whatsapp': 'WhatsApp पर पूछें',
+  'footer.line': 'भारतीय दुकानों के लिए बिलिंग और स्टॉक। भारत में निर्मित।',
+  'footer.home': 'होम',
+  'footer.guide': 'स्टेप-बाय-स्टेप गाइड',
+
+  /* ---------- home ---------- */
+  'home.title': 'Kanakku — भारतीय दुकानों के लिए बिलिंग और स्टॉक',
+  'hero.eyebrow': 'बिल · स्टॉक · GST — भारतीय दुकानों के लिए',
+  'hero.h1': 'इंटरनेट के बिना भी<br><span class="nowrap">न रुकने वाली बिलिंग।</span>',
+  'hero.lede': 'Kanakku आपकी दुकान के अपने Windows कंप्यूटर पर चलता है। स्कैन, तौल, बिल और प्रिंट कुछ ही सेकंड में। आपका डेटा दुकान से बाहर नहीं जाता।',
+  'hero.fine': '30 दिन मुफ़्त · कार्ड नहीं, रजिस्ट्रेशन नहीं · Windows 10 या 11',
+  'hero.guide': 'नए हैं? हर स्क्रीन को स्टेप-बाय-स्टेप देखें →',
+  'hero.tag1': '2.35 किलो · तौलकर जोड़ा',
+  'hero.tag2': 'इंटरनेट की ज़रूरत नहीं',
+
+  'shops.eyebrow': 'आपकी दुकान के काम के अनुसार बना',
+  'shop.grocery': 'किराना',
+  'shop.super': 'सुपरमार्केट',
+  'shop.hardware': 'हार्डवेयर & इलेक्ट्रिकल्स',
+  'shop.construction': 'निर्माण सामग्री',
+  'shop.bakery': 'बेकरी & केक शॉप',
+  'shops.note': 'अपना व्यवसाय एक बार चुनें। सिर्फ़ आपके काम की इकाइयाँ दिखेंगी — खुले अनाज के लिए किलो और ग्राम; सीमेंट-रेत के लिए बोरी और cft; पेस्ट्री के लिए पीस। बाकी छिपी रहेंगी। निर्माण सामग्री की दुकानों के लिए रोज़ के किराए वाले सामान का विकल्प भी है।',
+
+  'promise.eyebrow': 'ऑफ़लाइन बिलिंग',
+  'promise.h2': 'बिलिंग कभी नहीं रुकती।',
+  'promise.p': 'इंटरनेट न होने पर भी बिक्री, रिफ़ंड और उधार वसूली चलती रहती है। नेटवर्क वापस आते ही आपका डेटा अपने आप सेव हो जाता है।',
+  'promise.pill1.t': 'ऑटो सिंक',
+  'promise.pill1.s': 'सरल कीमत',
+  'promise.pill2.t': 'ऑफ़लाइन काम करता है',
+  'promise.pill2.s': 'इंटरनेट ज़रूरी नहीं।',
+  'promise.pill3.t': 'ऑटो सिंक',
+  'promise.pill3.s': 'सरल कीमत',
+  'promise.pill4.t': '30 दिन मुफ़्त',
+  'promise.pill4.s': '30 दिनों का फ़्री ट्रायल',
+  'fact.net': 'बिल बनाने के लिए इंटरनेट चाहिए',
+  'fact.price': 'सालाना, सब कुछ शामिल',
+  'fact.days': '30 दिन',
+  'fact.free': 'मुफ़्त, सभी सुविधाओं के साथ',
+
+  'feat.eyebrow': 'काउंटर पर ज़रूरी सब कुछ',
+  'feat.title': 'कतार के लिए एक स्क्रीन। <br class="hide-sm">कुछ भी बीच में नहीं आता।',
+  'feat.pay.h': 'हर तरह से भुगतान',
+  'feat.pay.p': 'नकद, UPI QR, कार्ड या उधार — या एक ही बिल को कई तरीकों में बाँटें। QR में सही रकम होती है; गलत टाइप करने का झंझट नहीं।',
+  'feat.khata.h': 'ऐसा खाता जो कभी न भूले',
+  'feat.khata.p': 'हर उधार बिल ग्राहक के खाते में अपने आप जुड़ता है। देखें किसके पास कितना बकाया है और नकद या UPI से वसूली करें।',
+  'feat.gst.h': 'अकाउंटेंट के लिए आसान GST',
+  'feat.gst.p': 'हर बिल पर सही Tax Invoice। टैक्स दर के हिसाब से Taxable, CGST और SGST का सारांश — फ़ाइल डाउनलोड करें और सीधे अकाउंटेंट को भेजें।',
+  'feat.chart.h': 'जानें कौन से दिन व्यस्त रहते हैं',
+  'feat.chart.p': 'दिन और घंटे के हिसाब से बिक्री, भुगतान का तरीका, सबसे ज़्यादा बिकने वाले सामान और मुनाफ़ा — आज, इस महीने या अपनी चुनी तारीखों के लिए।',
+  'feat.reorder.h': 'स्टॉक कम? WhatsApp पर ऑर्डर।',
+  'feat.reorder.p': 'कम स्टॉक वाले सामान को Kanakku डीलर के हिसाब से सही मात्रा में दिखाता है। एक क्लिक में ऑर्डर भेजें।',
+  'card.scan.h': 'स्कैन, तौल, हो गया',
+  'card.scan.p': 'बारकोड, वजन या रुपये के हिसाब से खुले सामान, और वेइंग-स्केल लेबल। एक बिल होल्ड करके अगले ग्राहक को सर्व करें।',
+  'card.stock.h': 'स्टॉक इन, एक ही बार में',
+  'card.stock.p': 'डीलर का माल आते ही हर आइटम मात्रा और रेट के साथ स्कैन करें। स्टॉक बढ़ता है और नई खरीद दर मुनाफ़ा रिपोर्ट में जुड़ जाती है।',
+  'card.safe.h': 'आपका डेटा, सुरक्षित',
+  'card.safe.p': 'सब कुछ आपके कंप्यूटर पर रहता है। रोज़ और दिन बंद करते समय ऑटोमैटिक बैकअप, साथ ही पेन ड्राइव में एक कॉपी।',
+  'card.staff.h': 'स्टाफ़ और काउंटर',
+  'card.staff.p': 'कैशियर और ओनर रोल, ज़्यादा डिस्काउंट के लिए ओनर का PIN, और दुकान के Wi-Fi पर अतिरिक्त बिलिंग काउंटर।',
+
+  'docs.eyebrow': 'नया · दस्तावेज़',
+  'docs.h2': 'आपके अपने लेटरहेड पर एस्टीमेट और बिल।',
+  'docs.p': 'एक मिनट में एस्टीमेट या कोटेशन बनाएँ। प्रिंट करें या PDF सेव करके WhatsApp पर भेजें — आपके लोगो, आपके रंग और आपकी शर्तों के साथ।',
+  'docs.t1': 'अपने लोगो की फ़ोटो अपलोड करें। बैकग्राउंड अपने आप हट जाता है।',
+  'docs.t2': 'निर्माण सामग्री दुकानों के लिए: सेंटरिंग शीट और प्रॉप्स रोज़ के किराए पर जोड़ें।',
+  'docs.t3': 'सरिया और रिंग के लिए वजन के साथ साइज़ और पीस गिनती।',
+  'docs.t4': 'ग्राहक की जानकारी याद रहती है। अगली बार बस तीन अक्षर टाइप करें।',
+  'docs.t5': 'किसी भी बिक्री को पूरे A4 बिल में बदलें, और चिट्ठियाँ भी उसी लेटरहेड पर।',
+  'docs.more': 'देखें यह कैसे काम करता है, स्टेप-बाय-स्टेप →',
+  'docs.badge': 'सेंटरिंग · 15 दिन किराए पर',
+
+  'tour.eyebrow': 'खुद देखिए',
+  'tour.title': 'दुकान की एक छोटी सी झलक।',
+  'tab.billing': 'बिलिंग',
+  'tab.products': 'प्रोडक्ट्स',
+  'tab.stockin': 'स्टॉक इन',
+  'tab.documents': 'दस्तावेज़',
+  'tab.reports': 'रिपोर्ट',
+  'tab.bills': 'बिल',
+  'tab.reorder': 'रीऑर्डर',
+  'cap.billing': 'टाइल पर टैप करें, बारकोड स्कैन करें या कोड टाइप करें। दूसरी स्क्रीन पर जाने या बिजली जाने पर भी बिल सुरक्षित रहता है।',
+  'cap.products': 'हर आइटम की कीमत, MRP, GST और स्टॉक। कम स्टॉक अलग दिखता है। चाहें तो पूरी लिस्ट Excel में एडिट करें।',
+  'cap.stockin': 'डीलर की डिलीवरी एक साथ दर्ज करें: हर आइटम मात्रा और रेट के साथ, फिर Save।',
+  'cap.documents': 'किराए वाले आइटम्स के साथ एस्टीमेट, और बगल में बिल्कुल वैसा ही प्रिंट होने वाला A4 पेज।',
+  'cap.reports': 'शुद्ध बिक्री, वसूला गया GST और कुल मुनाफ़ा एक नज़र में, दिन बंद करते समय गल्ले की नकदी के मिलान के साथ।',
+  'cap.bills': 'हर बिल नंबर, नाम या फ़ोन से खोजा जा सकता है। दोबारा प्रिंट करें या सामान वापस लें।',
+  'cap.reorder': 'कम हो रहा सामान, डीलर के हिसाब से समूहित, WhatsApp पर भेजने के लिए तैयार।',
+
+  'steps.eyebrow': 'एक ही दोपहर में बिलिंग शुरू',
+  'steps.title': 'तीन आसान स्टेप। किसी तकनीशियन की ज़रूरत नहीं।',
+  'step1.h': 'डाउनलोड और इंस्टॉल करें',
+  'step1.p': 'सिर्फ़ एक फ़ाइल। कंप्यूटर चालू करते ही यह अपने आप शुरू हो जाता है।',
+  'step2.h': 'अपने प्रोडक्ट्स जोड़ें',
+  'step2.p': 'इन्हें टाइप करें या हमारी Excel शीट भरकर पूरी दुकान एक बार में इम्पोर्ट करें।',
+  'step3.h': 'बिल बनाना शुरू करें',
+  'step3.p': 'प्रिंटर और स्कैनर जोड़ें। पहला बिल करीब एक मिनट में बन जाता है।',
+  'ss.h': 'नीली “Windows protected your PC” स्क्रीन दिख रही है?',
+  'ss.p': 'छोटी कंपनी के नए सॉफ़्टवेयर के लिए यह सामान्य है। <strong>More info</strong> दबाएँ और फिर <strong>Run anyway</strong> चुनें। अपडेट के समय भी यही दिख सकता है।',
+  'steps.more': 'पहले पूरा देखना चाहते हैं? <a class="more-link" href="guide.html">हर स्क्रीन को स्टेप-बाय-स्टेप देखें →</a>',
+
+  'price.eyebrow': 'कीमत',
+  'price.title': 'एक कीमत। सब कुछ शामिल।',
+  'price.per': '/ वर्ष',
+  'price.sub': 'एक दुकान, एक बिलिंग काउंटर — रोज़ के ₹14 से भी कम',
+  'price.t1': 'सभी सुविधाएँ, हर तरह की दुकान के लिए',
+  'price.t2': 'सभी अपडेट, अपनी मर्ज़ी से इंस्टॉल करें',
+  'price.t3': 'ज़रूरत पड़ने पर WhatsApp पर सहायता',
+  'price.t4': 'नवीनीकरण के लिए 15 दिन का समय — बिलिंग कभी नहीं रुकती',
+  'price.t5': 'अतिरिक्त काउंटर? प्रति काउंटर ₹3,000 एक बार — सालाना शुल्क ₹4,999 ही रहेगा',
+  'price.start': '30 दिन मुफ़्त शुरू करें',
+  'price.buy': 'खरीदने के लिए तैयार? WhatsApp पर मैसेज करें →',
+
+  'faq.title': 'दुकानदार जो सवाल पूछते हैं',
+  'faq.q1': 'क्या इंटरनेट ज़रूरी है?',
+  'faq.a1': 'नहीं। बिलिंग, प्रिंटिंग, स्टॉक और रिपोर्ट — सब बिना इंटरनेट के चलते हैं। Kanakku दिन में बस एक बार अपडेट चेक करने के लिए इंटरनेट देखता है।',
+  'faq.q2': 'कौन सा कंप्यूटर चाहिए?',
+  'faq.a2': 'Windows 10 या 11 वाला कोई भी कंप्यूटर चलेगा। दुकान के Wi-Fi पर फ़ोन और टैबलेट से भी Kanakku खोला जा सकता है, बस मुख्य इंस्टॉलेशन Windows कंप्यूटर पर होना चाहिए।',
+  'faq.q3': 'अगर नवीनीकरण न करूँ तो क्या होगा?',
+  'faq.a3': 'आपका साल पूरा होने पर अपडेट रुक जाते हैं। अगले 15 दिनों तक बाकी सब चलता रहता है ताकि आप नवीनीकरण कर सकें। उसके बाद रिपोर्ट, GST सारांश, रीऑर्डर, Excel इम्पोर्ट और स्टाफ़ सेटिंग्स नई लाइसेंस की डालने तक लॉक रहती हैं — की डालते ही सब वापस खुल जाता है। बिलिंग, रिटर्न, उधार खाता और रोज़ का ऑटो बैकअप कभी नहीं रुकते।',
+  'faq.q4': 'कंप्यूटर खराब हो गया, क्या मेरा डेटा चला गया?',
+  'faq.a4': 'नहीं — बस रोज़ का बैकअप पेन ड्राइव पर रखें। नए कंप्यूटर पर Kanakku इंस्टॉल करें और Settings से उसी फ़ाइल से रीस्टोर करें।',
+  'faq.q5': 'क्या यह UPI भुगतान की पुष्टि करता है?',
+  'faq.a5': 'Kanakku बिल के लिए सही रकम वाला UPI QR दिखाता है। पेमेंट आया या नहीं, यह पहले की तरह अपने फ़ोन या साउंडबॉक्स पर जाँचें।',
+  'faq.q6': 'क्या मैं एस्टीमेट और कोटेशन बना सकता हूँ?',
+  'faq.a6': 'हाँ। Documents स्क्रीन से अपने लोगो वाले लेटरहेड पर एस्टीमेट, कोटेशन, चिट्ठी और पूरा A4 बिल बनाएँ। प्रिंट करें या PDF सेव करके WhatsApp पर भेजें। निर्माण दुकानें रोज़ के किराए वाले आइटम भी जोड़ सकती हैं।',
+  'faq.q7': 'अगर अभी प्रिंटर न हो तो?',
+  'faq.a7': 'कोई बात नहीं, बिलिंग जारी रखें। हर बिल सेव होता है और स्क्रीन बता देती है कि प्रिंट नहीं हुआ। बाद में प्रिंटर जोड़कर Bills से कोई भी पुराना बिल प्रिंट कर लें।',
+  'faq.q9': 'क्या एक से ज़्यादा काउंटर पर बिल बना सकते हैं?',
+  'faq.a9': 'हाँ। Kanakku आपके मुख्य कंप्यूटर पर चलता है और दुकान के नेटवर्क पर मौजूद अन्य कंप्यूटर, फ़ोन या टैबलेट उसी से बिल बनाते हैं — वही स्टॉक, वही बिल और वही खाता। हर अतिरिक्त काउंटर ₹3,000 एक बार। सालाना नवीनीकरण ₹4,999 ही रहेगा। अतिरिक्त काउंटर आपकी उसी लाइसेंस की में जुड़ते हैं।',
+  'faq.q8': 'क्या यह मेरी दुकान के लिए सही है?',
+  'faq.a8': 'काउंटर पर बेचने वाली दुकानों के लिए बनाया गया है: किराना, सुपरमार्केट, हार्डवेयर, निर्माण सामग्री और बेकरी। रेस्टोरेंट, मेडिकल स्टोर, सैलून और कपड़ों की दुकानों के लिए अभी उपयुक्त नहीं है।',
+
+  'final.h2': 'इस हफ़्ते अपने काउंटर पर आज़माकर देखें।',
+  'final.p': '30 दिन मुफ़्त। अगर यह आपके मौजूदा तरीके से तेज़ न लगे, तो बस अनइंस्टॉल कर दें।',
+
+  /* ---------- walkthrough ---------- */
+  'guide.title': 'Kanakku कैसे काम करता है — स्टेप-बाय-स्टेप गाइड',
+  'g.eyebrow': 'स्टेप-बाय-स्टेप गाइड',
+  'g.h1': 'हर स्क्रीन, स्टेप-बाय-स्टेप।',
+  'g.lede': 'पहले दिन से बैक ऑफिस तक: 16 स्क्रीन, हर एक की तस्वीर के साथ।',
+  'g.shops': 'तस्वीरें दो डेमो दुकानों से हैं:',
+  'g.shop1': '<b>Sri Lakshmi Stores</b> · किराना',
+  'g.shop2': '<b>RJS Traders</b> · निर्माण सामग्री',
+
+  'ch.start': 'शुरुआत',
+  'ch.counter': 'काउंटर पर',
+  'ch.stock': 'ग्राहक और स्टॉक',
+  'ch.docs': 'दस्तावेज़',
+  'ch.office': 'बैक ऑफिस',
+
+  'g.setup.h': 'अपनी दुकान सेट करें',
+  'g.setup.p': 'पहली बार खोलने पर बस एक ही स्क्रीन।',
+  'g.setup.s1': 'अपनी दुकान का प्रकार चुनें',
+  'g.setup.s2': 'नाम, पता और फ़ोन नंबर',
+  'g.setup.s3': 'अपना PIN सेट करें',
+
+  'g.signin.h': 'PIN से साइन इन करें',
+  'g.signin.p': 'हर किसी का अपना PIN।',
+  'g.signin.s1': 'PIN टाइप करें और Enter दबाएँ',
+  'g.signin.s2': 'काउंटर छोड़ने पर <b>Lock</b> करें',
+
+  'g.products.h': 'प्रोडक्ट्स जोड़ना',
+  'g.products.p': 'कीमत, MRP, GST और स्टॉक एक ही जगह।',
+  'g.products.s1': '<b>Add product</b> या Excel से इम्पोर्ट करें',
+  'g.products.s2': 'खुले सामान किलो में, छोटे कोड के साथ',
+  'g.products.s3': 'गलत एंट्री को <b>Delete</b> करें',
+
+  'g.billing.h': 'बिल बनाना',
+  'g.billing.p': 'बाईं ओर आइटम, दाईं ओर बिल।',
+  'g.billing.s1': 'स्कैन, टाइल या टाइप करें',
+  'g.billing.s2': 'खुले आइटम: वजन या ₹ रकम',
+  'g.billing.s3': '<b>Hold</b> <span class="kbd">F4</span> · <b>Recall</b> <span class="kbd">F5</span>',
+
+  'g.pay.h': 'भुगतान लेना',
+  'g.pay.p': 'नकद, UPI, कार्ड, उधार या स्प्लिट।',
+  'g.pay.s1': '<b>Pay</b> <span class="kbd">F2</span> दबाएँ',
+  'g.pay.s2': 'UPI QR पर सही रकम',
+  'g.pay.s3': 'रसीद अपने आप प्रिंट होती है',
+
+  'g.saved.h': 'बिक्री के बाद',
+  'g.saved.p': 'प्रिंटर न होने पर भी हर बिक्री सेव दिखाई जाती है।',
+  'g.saved.s1': '<b>Bills</b> से कभी भी प्रिंट करें',
+  'g.saved.s2': 'नए बिल के लिए अगला आइटम स्कैन करें',
+
+  'g.bills.h': 'बिल खोजना, रीप्रिंट और रिटर्न',
+  'g.bills.p': 'बनाया गया हर बिल खोजा जा सकता है।',
+  'g.bills.s1': 'नंबर, नाम या फ़ोन से खोजें',
+  'g.bills.s2': 'रीप्रिंट करें या A4 के रूप में खोलें',
+  'g.bills.s3': '<b>Return items</b>: स्टॉक वापस जुड़ता है',
+
+  'g.khata.h': 'ग्राहक और उधार खाता',
+  'g.khata.p': 'उधार बिल ग्राहक के खाते में अपने आप जुड़ते हैं।',
+  'g.khata.s1': 'देखें किसके पास कितना बकाया है',
+  'g.khata.s2': 'नकद / UPI में <b>Receive payment</b>',
+
+  'g.stockin.h': 'डीलर से स्टॉक इन',
+  'g.stockin.p': 'पूरी डिलीवरी एक ही बार में दर्ज करें।',
+  'g.stockin.s1': 'डीलर चुनें',
+  'g.stockin.s2': 'आइटम, मात्रा और रेट',
+  'g.stockin.s3': '<b>Save</b> — स्टॉक बढ़ता है',
+
+  'g.reorder.h': 'WhatsApp पर रीऑर्डर',
+  'g.reorder.p': 'कम हो रहे आइटम, डीलर के हिसाब से।',
+  'g.reorder.s1': 'मात्रा जाँचें',
+  'g.reorder.s2': '<b>Send on WhatsApp</b>',
+  'g.reorder.s3': '<b>Goods arrived</b> — स्टॉक इन अपने आप भर जाता है',
+
+  'g.lh.h': 'आपका लेटरहेड',
+  'g.lh.p': 'एक बार सेट करें, हर दस्तावेज़ पर लागू।',
+  'g.lh.s1': 'लोगो फ़ोटो — बैकग्राउंड अपने आप हटता है',
+  'g.lh.s2': 'आपके काम के बारे में एक लाइन',
+  'g.lh.s3': 'एक रंग चुनें',
+
+  'g.est.h': 'एस्टीमेट और कोटेशन',
+  'g.est.p': 'बाईं ओर लिखें, दाईं ओर पेज देखें।',
+  'g.est.s1': '3 अक्षर — ग्राहक की जानकारी भर जाती है',
+  'g.est.s2': '<b>On rent</b>: मात्रा × रेट × दिन',
+  'g.est.s3': 'प्रिंट करें या WhatsApp के लिए PDF',
+
+  'g.a4.h': 'A4 बिल और चिट्ठियाँ',
+  'g.a4.p': 'कोई भी बिक्री पूरे पेज पर, आपके लेटरहेड के साथ।',
+  'g.a4.s1': '<b>A4 bill</b>: बिक्री चुनें',
+  'g.a4.s2': '<b>Letter</b>: बस टाइप करें',
+
+  'g.reports.h': 'रिपोर्ट, GST और दिन बंद करना',
+  'g.reports.p': 'बिक्री, मुनाफ़ा और GST एक स्क्रीन पर।',
+  'g.reports.s1': 'कोई भी तारीख रेंज चुनें',
+  'g.reports.s2': 'अकाउंटेंट के लिए GST सारांश',
+  'g.reports.s3': '<b>Close day</b> — गल्ले की नकदी मिलाएँ',
+
+  'g.staff.h': 'स्टाफ़ और PIN',
+  'g.staff.p': 'हर किसी को काम के हिसाब से अनुमति।',
+  'g.staff.s1': 'कैशियर, मैनेजर और ओनर',
+  'g.staff.s2': 'बड़े डिस्काउंट के लिए मैनेजर PIN',
+
+  'g.backup.h': 'बैकअप और अपडेट',
+  'g.backup.p': 'ऑटोमैटिक बैकअप। बिलिंग कभी नहीं रुकती।',
+  'g.backup.s1': 'रोज़ और दिन बंद करते समय',
+  'g.backup.s2': 'पेन ड्राइव पर एक कॉपी',
+  'g.backup.s3': 'जब तक आप <b>Install now</b> न दबाएँ, अपडेट इंतज़ार करता है',
+
+  'g.end.h2': 'अपने काउंटर पर आज़माने के लिए तैयार?',
+  'g.end.p': '30 दिन मुफ़्त, सभी सुविधाओं के साथ। मदद चाहिए तो WhatsApp पर पूछें।',
+};
+
 (() => {
   const KEY = 'kanakku-lang';
+  const LANG_META = {
+    en: { short: 'Eng', name: 'English' },
+    ta: { short: 'தமிழ்', name: 'தமிழ்' },
+    hi: { short: 'हिन्दी', name: 'हिन्दी' },
+  };
   const saved = () => {
     try {
       const q = new URLSearchParams(location.search).get('lang');
-      if (q === 'ta' || q === 'en') return q;
-      return localStorage.getItem(KEY) || ((navigator.language || '').toLowerCase().startsWith('ta') ? 'ta' : 'en');
+      if (q && Object.prototype.hasOwnProperty.call(LANG_META, q)) return q;
+      const stored = localStorage.getItem(KEY);
+      if (stored && Object.prototype.hasOwnProperty.call(LANG_META, stored)) return stored;
+      return 'en';
     } catch {
       return 'en';
     }
   };
 
   function apply(lang) {
-    const ta = lang === 'ta';
-    document.documentElement.lang = ta ? 'ta' : 'en';
+    const validLang = Object.prototype.hasOwnProperty.call(LANG_META, lang) ? lang : 'en';
+    const dict = validLang === 'ta' ? TA : validLang === 'hi' ? HI : null;
+    document.documentElement.lang = validLang;
     for (const el of document.querySelectorAll('[data-t]')) {
       if (el.dataset.en === undefined) el.dataset.en = el.innerHTML;
-      const v = TA[el.dataset.t];
-      el.innerHTML = ta && v ? v : el.dataset.en;
+      const v = dict && dict[el.dataset.t];
+      el.innerHTML = v ? v : el.dataset.en;
     }
-    for (const b of document.querySelectorAll('[data-lang-toggle]')) {
-      b.textContent = ta ? 'English' : 'தமிழ்';
-      b.setAttribute('aria-label', ta ? 'Read this page in English' : 'இந்தப் பக்கத்தைத் தமிழில் படிக்க');
-      b.lang = ta ? 'en' : 'ta';
+    for (const menu of document.querySelectorAll('[data-lang-menu]')) {
+      const trigger = menu.querySelector('[data-lang-trigger]');
+      const label = menu.querySelector('[data-lang-label]');
+      if (label) label.textContent = LANG_META[validLang].short;
+      if (trigger) trigger.setAttribute('aria-label', `Language: ${LANG_META[validLang].name}`);
+      for (const opt of menu.querySelectorAll('[data-lang-option]')) {
+        opt.setAttribute('aria-selected', opt.dataset.langOption === validLang ? 'true' : 'false');
+      }
     }
   }
 
+  const closeAllMenus = (restoreFocus = false) => {
+    for (const menu of document.querySelectorAll('[data-lang-menu]')) {
+      const trigger = menu.querySelector('[data-lang-trigger]');
+      const list = menu.querySelector('.lang-dropdown');
+      if (list && !list.hidden) {
+        list.hidden = true;
+        if (trigger) {
+          trigger.setAttribute('aria-expanded', 'false');
+          if (restoreFocus) trigger.focus();
+        }
+      }
+    }
+  };
+
   let current = saved();
   apply(current);
-  document.addEventListener('click', (e) => {
-    if (!e.target.closest('[data-lang-toggle]')) return;
-    current = current === 'ta' ? 'en' : 'ta';
+
+  const selectLang = (next) => {
+    if (!Object.prototype.hasOwnProperty.call(LANG_META, next)) return;
+    current = next;
     try {
       localStorage.setItem(KEY, current);
     } catch {
       /* private window: the choice lasts for this page only */
     }
     apply(current);
+    closeAllMenus(true);
+  };
+
+  document.addEventListener('click', (e) => {
+    const opt = e.target.closest('[data-lang-option]');
+    if (opt) {
+      selectLang(opt.dataset.langOption);
+      return;
+    }
+    const trigger = e.target.closest('[data-lang-trigger]');
+    if (trigger) {
+      const menu = trigger.closest('[data-lang-menu]');
+      const list = menu && menu.querySelector('.lang-dropdown');
+      if (!list) return;
+      const open = list.hidden;
+      closeAllMenus(false);
+      list.hidden = !open;
+      trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {
+        const active = list.querySelector('[aria-selected="true"]') || list.querySelector('[data-lang-option]');
+        if (active) active.focus();
+      }
+      return;
+    }
+    if (!e.target.closest('[data-lang-menu]')) {
+      closeAllMenus(false);
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    const menu = e.target.closest('[data-lang-menu]');
+    if (!menu) {
+      if (e.key === 'Escape') closeAllMenus(false);
+      return;
+    }
+    const list = menu.querySelector('.lang-dropdown');
+    if (!list || list.hidden) return;
+    const options = Array.from(list.querySelectorAll('[data-lang-option]'));
+    const idx = options.indexOf(document.activeElement);
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closeAllMenus(true);
+    } else if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      const next = options[(idx + 1 + options.length) % options.length];
+      if (next) next.focus();
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      const prev = options[(idx - 1 + options.length) % options.length];
+      if (prev) prev.focus();
+    } else if ((e.key === 'Enter' || e.key === ' ') && idx >= 0) {
+      e.preventDefault();
+      selectLang(options[idx].dataset.langOption);
+    }
   });
 })();
